@@ -1,18 +1,14 @@
 # 🗺️ Finding Underserved Areas for Tobacco Retail Dealers in NYC using Geospatial Analytics
 
-```{=html}
 <p align="center">
-```
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-KMeans-F7931E?logo=scikitlearn)
-![Folium](https://img.shields.io/badge/Folium-Interactive%20Maps-success)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+  ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+  ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
+  ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-KMeans-F7931E?logo=scikitlearn)
+  ![Folium](https://img.shields.io/badge/Folium-Interactive%20Maps-success)
+  ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-```{=html}
 </p>
-```
 
 > **Leveraging Geospatial Analytics, Machine Learning, and Demographic
 > Data to Identify Potential Business Expansion Opportunities in New
